@@ -34,7 +34,7 @@
 * Docker Compose 1.29或更新版本
 
 
-**Ubuntu自带源中docker版本过低，请按照 [https://docs.docker.com/engine/install/]() 和 [https://docs.docker.com/compose/install/]() 正确安装最新版的Docker和Docker Compose。**
+**Ubuntu自带源中docker版本过低，请按照 [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/) 和 [https://docs.docker.com/compose/install/](https://docs.docker.com/compose/install/) 正确安装最新版的Docker和Docker Compose。**
 
 #### 准备工作
 
@@ -70,7 +70,7 @@
 
 #### 环境变量
 
-```
+```yaml
   - NODE_ENV=development # Node环境，testing或development
   - PHALA_MODULE=fetch # 启动的组件，fetch, trade, lifecycle
   - PHALA_LOGGER_LEVEL=debug
