@@ -1,6 +1,8 @@
 ## 前言
 
-本文是我们为中文开发社区特别准备的`runtime-bridge`说明文档。`runtime-bridge`、本文档及相关讨论仅服务于有二次开发能力的开发者，**如果您是普通用户，请联系客服进入我们的一般矿工交流群**。
+本项目提供一个符合云原生规范、基于redis的矿机集群管理RPC API的服务，最终目的在是不需要开发者对本项目进行代码修改的情况下，直接将本项目部署在容器中即可提供其他项目调用的RPC。同时，本项目将在大部分场景下替代[pHost](https://github.com/Phala-Network/phala-blockchain/tree/master/standalone/phost)。
+
+`runtime-bridge`、本文档及相关讨论仅服务于有二次开发能力的开发者，**如果您是普通用户，请联系客服进入我们的一般矿工交流群**。
 
 
 * 提问前请先：
