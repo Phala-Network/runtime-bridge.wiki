@@ -24,8 +24,6 @@
 
 ## 部署
 
-如以下部署说明与Github上的说明有出入，请以[Github上的说明](https://github.com/Phala-Network/runtime-bridge/blob/master/README.md)为准。
-
 ### 通过Docker Compose运行
 
 #### 需求
