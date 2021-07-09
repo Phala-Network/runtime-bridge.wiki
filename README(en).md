@@ -87,5 +87,5 @@ Run `pnpm node -- --experimental-json-modules --es-module-specifier-resolution=n
 
 It's unnecessary to do the tuning during development and testing.
 
-When there are more than 500 workers in the setup, the machine running the `lifecycle` component should be tuned to be able to maintain huge amount of TCP connections，[an example](https://github.com/Phala-Network/runtime-bridge/tree/master/system/bridge/etc/sysctl.d)is provided for referring, be ware that we can not provides support of the Linux kernel and your actual environment.
+When there are more than 500 workers in the setup, the machine running the `lifecycle` component should be tuned to be able to maintain huge amount of TCP connections，[an example](https://github.com/Phala-Network/runtime-bridge/tree/master/system/bridge/etc/sysctl.d) is provided for referring, be ware that we can not provides support of the Linux kernel and your actual environment.
 
