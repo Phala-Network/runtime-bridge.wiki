@@ -21,6 +21,7 @@
 
 当前dev链的主节点运行在Google Cloud上，**请自行解决网络连接性**问题。
 
+请联系`support@phala.network`获取dev链上的PHA代币，来信请附上钱包地址。
 
 ## 部署
 
@@ -43,7 +44,7 @@
 
 #### 启动服务
 
-* `docker-compose up -d redis`
+* `docker-compose up -d redis io`
 * `docker-compose up -d fetch`
   * 该服务用于获取链上区块并在本地缓存。
 * `docker-compose up -d trade`
@@ -51,7 +52,7 @@
   * 在设计时已考虑同时运行多个实例，但是还未在此场景进行过测试。
 * `docker-compose up -d lifecycle`
   * 该服务用于管理矿机状态
-* 注：`runtime-bridge`使用的RocksDB为线程安全模型，且其依赖文件系统的I/O性能，因此`fetch`和`lifecycle`组件只可运行一个instance并要求硬盘有足够好的随机读写性能。
+* 注：`runtime-bridge`使用的RocksDB/LevelDB为线程安全模型，且其依赖文件系统的I/O性能，因此`io`组件只可运行一个instance并要求硬盘有足够好的随机读写性能。
 
 
 ### 直接在本机运行（不推荐）
@@ -77,6 +78,8 @@
   - PHALA_MAIN_CHAIN_ENDPOINT= # 平行链Websocket节点地址，暂不需要
   - PHALA_CHAIN_ENDPOINT=wss://path.to.phala.node/ws # Phala Websocket节点地址
   - PHALA_REDIS_ENDPOINT=redis://redis:6379/ # redis地址
+  - PHALA_DB_HOST=io # 数据库地址（仅域名或IP）
+  - PHALA_DB_PORT_BASE=9000 # 数据库通讯端口基数
 ```
 
 
@@ -91,25 +94,3 @@
 开发、测试时无需修改内核参数。
 
 当生产环境拥有大量（大于500台）矿机的时候，运行`lifecycle`组件的机器需要按照会同时维持大量TCP连接的情况适当调整内核参数，[git repo内的配置](https://github.com/Phala-Network/runtime-bridge/tree/master/system/bridge/etc/sysctl.d)仅供参考，我们没有能力对您的环境进行Linux内核相关的技术支持。
-
-
-## 开发进度（随时更新）
-
-- [x] 更换数据库为rocksdb
-- [x] 将pruntime全量更新block数据改为更新kv statement diff
-- [x] 适配新的经济模型和挖矿模型
-  - [x] 等待链完成新模型实现
-- [ ] 适配从平行链获取数据
-- [x] 更新重构后的文档
-- [ ] 重构：Redis RPC全部实现
-- [x] 重构：fetch
-- [x] 重构：trade
-- [x] 重构：lifecycle
-- [ ] `runtime-bridge-moniter`（基于网页的管理界面）
-  - [x] 展示矿机链上状态
-  - [ ] 增加/禁用机器
-  - [ ] kick
-  - [ ] 自动充值
-- [ ] 公共矿池架构的简单示例实现
-
-
