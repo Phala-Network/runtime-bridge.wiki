@@ -46,7 +46,7 @@ To get PHA coins on the development network, please contact `support@phala.netwo
   * this component is design to work as a cluster, but not tested yet in this scenario.
 * `docker-compose up -d lifecycle`
   * this component manages lifecycle and states of workers.
-* Notice：`runtime-bridge` uses RocksDB which is thread-safe，thus `fetch` and `lifecycle` can only keep one instance running while they rely on the random I/O performance of the filesystem.
+* Notice：`runtime-bridge` uses RocksDB/LevelDB which is thread-safe，thus `io` can only keep one instance running while they rely on the random I/O performance of the filesystem.
 
 
 ### Run directly(UNRECOMMENDED)
@@ -72,6 +72,8 @@ Run `pnpm node -- --experimental-json-modules --es-module-specifier-resolution=n
   - PHALA_MAIN_CHAIN_ENDPOINT= # WebSocket endpoint for parachain, not used yet
   - PHALA_CHAIN_ENDPOINT=wss://path.to.phala.node/ws # WebSocket endpoint for Phala node
   - PHALA_REDIS_ENDPOINT=redis://redis:6379/ # Redis endpoint
+  - PHALA_DB_HOST=io # host(IP or FQDN) for io component
+  - PHALA_DB_PORT_BASE=9000 # base number for the io component
 ```
 
 
