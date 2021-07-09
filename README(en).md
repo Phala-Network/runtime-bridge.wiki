@@ -15,6 +15,8 @@ The docker image of the dev chain is available on Dockerhub([phalanetwork/phala-
 
 The dev chain is under actively development，**it could be reset in anytime**，please update node container and delete `data/0` and `data/1` in the `runtime-bridge` volume.
 
+To get PHA coins on the development network, please contact `support@phala.network` with your account address.
+
 ## Deployment
 
 ### via Docker Compose
@@ -36,7 +38,7 @@ The dev chain is under actively development，**it could be reset in anytime**�
 
 #### Start services
 
-* `docker-compose up -d redis`
+* `docker-compose up -d redis io`
 * `docker-compose up -d fetch`
   * this component fetches block data and build caches locally.
 * `docker-compose up -d trade`
