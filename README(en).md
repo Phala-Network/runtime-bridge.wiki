@@ -76,6 +76,11 @@ Run `pnpm node -- --experimental-json-modules --es-module-specifier-resolution=n
   - PHALA_DB_PORT_BASE=9000 # base number for the io component
 ```
 
+## Using the Redis RPC
+
+RPC and type definitions are available in [https://github.com/Phala-Network/runtime-bridge-proto/blob/main/message.proto](https://github.com/Phala-Network/runtime-bridge-proto/blob/main/message.proto).
+
+Due to the actively development, anything in this project will change without noticing, detailed usage documents will be provided as soon as the new mining mechanism be merged.
 
 ## FAQ
 
