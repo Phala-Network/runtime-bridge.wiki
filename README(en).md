@@ -8,10 +8,10 @@
   * ensure you have already acknowledged in Linux, Node.js and Container technologies.
 
 ### Storage Requirements
-* A high-end PCI-E x4 SSD with big cache and great random I/O performance is recommended
+* A high-end PCI-E 4.0 x4 SSD with big cache and great random I/O performance is recommended;
 * Space usage for each block in average:
-  * 25 KiB using LevelDB
-  * 18 KiB using RocksDB
+  * 25 KiB using LevelDB,
+  * 18 KiB using RocksDB.
 
 ### Development Phala Substrate Endpoint
 
