@@ -64,6 +64,14 @@ This method is for development.
 * Node.js 14 (Latest LTS)
 * Local Phala Node
 
+#### Set up dependencies and generate Protobuf interfaces
+```bash
+  git submodule init
+  git submodule update
+  pnpm install
+  pnpm proto:build
+```
+
 #### The entrypoint
 
 Run `pnpm node -- --experimental-json-modules --es-module-specifier-resolution=node --harmony-top-level-await src/index` to start components, it receives environment variables as parameters.
