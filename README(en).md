@@ -7,6 +7,12 @@
   * ensure networking between components;
   * ensure you have already acknowledged in Linux, Node.js and Container technologies.
 
+### Storage Requirements
+* A high-end PCI-E x4 SSD with big cache and great random I/O performance is recommended
+* Space usage for each block in average:
+  * 25 KiB using LevelDB
+  * 18 KiB using RocksDB
+
 ### Development Phala Substrate Endpoint
 
 The `poc4.phala.network` endpoint for general purpose mining test is too old to be compatible with `runtime-bridge`.
